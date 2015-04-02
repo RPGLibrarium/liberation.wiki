@@ -4,7 +4,7 @@ Use Case - Diagramm
 
 Aktivitätsdiagramm
 ------------------
-![Diagramm](https://github.com/RPGLibrarium/Liberation-Doc/blob/master/Analyse/aktivitatsdiagram-ausleih.png"Aktivitätsdiagramm")
+![Diagramm](https://github.com/RPGLibrarium/Liberation-Doc/blob/master/Analyse/aktivitatsdiagram-ausleih.png "Aktivitätsdiagramm")
 
 Klassendiagramm ohne Auth.
 --------------------------
