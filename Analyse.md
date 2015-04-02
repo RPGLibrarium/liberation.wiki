@@ -1,6 +1,6 @@
 Use Case - Diagramm
 ------------------
-![Diagramm](https://media.taiga.io/attachments/4/8/a/7/aec18a05cf5192c5e634dc0a4fe8a98fd9e15350f5b3c4fafb05c76050da/usecase-diagramm.png "Use Case - Diagramm")
+![Diagramm](https://github.com/RPGLibrarium/Liberation-Doc/blob/master/Analyse/UseCase-Diagramm.png "Use Case - Diagramm")
 
 Aktivitätsdiagramm
 ------------------
