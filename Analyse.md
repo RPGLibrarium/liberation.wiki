@@ -21,3 +21,7 @@ Datenmodell Authentifikation
 Architekturentwurf im Komponentendiagramm
 ----------------------------
 ![Diagramm](https://github.com/RPGLibrarium/Liberation-Doc/blob/master/Analyse/Komponenten%20Diagramm.png "Komponenten Diagramm")
+
+Backendklassen im Paketdiagramm
+-------------------------------
+![Diagramm](https://github.com/RPGLibrarium/Liberation-Doc/blob/master/Entwurf/Backend%20Java%20Package.png "Java Paketdiagramm")
